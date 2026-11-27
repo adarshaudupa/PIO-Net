@@ -150,6 +150,7 @@ PIO-Net/
 │   ├── Noise_Robustness_Report.md
 │   └── Go_NoGo_Checkpoint_Report.md
 ├── energy_model/            # Physical RP2040 dynamic & static energy profiler
+│   ├── logs/                # Empirical INA226 hardware captures (config_c_pionet_*.csv)
 │   ├── clap_detector.py     # Real-time streaming INA226 current/voltage telemetry parser
 │   └── yes_test_log.txt     # Empirical hardware INA226 capture logs
 ├── evaluation/              # Sim-to-real noise robustness and visual generation
