@@ -62,6 +62,16 @@ Continuous acoustic keyword spotting (KWS) typically demands tens of milliwatts,
 * **Zero Bus Contention:** Verified across 5,000 AHB crossbar arbitration cycles.
 * **Fast Wake Latency:** Post-wake inference takes only 6.44 ms.
 
+### Evaluation Figures
+
+<p align="center">
+  <img src="docs/figures/pionet_energy_waterfall.png" width="85%" alt="PIO-Net Energy Waterfall" />
+</p>
+<p align="center">
+  <img src="docs/figures/pionet_det_curves.png" width="48%" alt="PIO-Net DET Curves" />
+  <img src="docs/figures/pionet_confusion_matrix.png" width="48%" alt="PIO-Net Confusion Matrix" />
+</p>
+
 ---
 
 ## 📂 Repository Structure
