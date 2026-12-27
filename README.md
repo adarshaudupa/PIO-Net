@@ -1,9 +1,6 @@
 # 🎙️ PIO-Net: Ultra-Low-Power Cascaded Acoustic Wake-Up on RP2040 Microcontrollers
 
-[![Tests](https://img.shields.io/badge/Tests-34%2F34%20Passing-brightgreen)](verification/)
-[![Target Conference](https://img.shields.io/badge/Target-ACM%20SenSys%202027-blue)](https://sensys27.hotcrp.com/)
-[![Target Symposium](https://img.shields.io/badge/Target-IIT%20Bombay%20ResCon%202026-orange)](https://unstop.com/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+**Tests:** [34/34 Passing](verification/) · **Targets:** [ACM SenSys 2027](https://sensys27.hotcrp.com/) · [IIT Bombay ResCon 2026](https://unstop.com/) · **License:** [MIT](LICENSE)
 
 **Authors:** Gigi Koneti\*, Adarsh\*, Anukul\*  
 *\*All authors contributed equally to this work (Co-First Authorship).*
