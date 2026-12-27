@@ -1,9 +1,6 @@
 # 🎙️ PIO-Net: Ultra-Low-Power Cascaded Acoustic Wake-Up on RP2040 Microcontrollers
 
-[![Tests](https://img.shields.io/badge/Tests-34%2F34%20Passing-brightgreen)](verification/)
-[![Target Conference](https://img.shields.io/badge/Target-ACM%20SenSys%202027-blue)](https://sensys27.hotcrp.com/)
-[![Target Symposium](https://img.shields.io/badge/Target-IIT%20Bombay%20ResCon%202026-orange)](https://unstop.com/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+**Tests:** [34/34 Passing](verification/) · **Targets:** [ACM SenSys 2027](https://sensys27.hotcrp.com/) · [IIT Bombay ResCon 2026](https://unstop.com/) · **License:** [MIT](LICENSE)
 
 **Authors:** Gigi Koneti\*, Adarsha Udupa Baikady\*, Anukul Anand\*  
 *\*All authors contributed equally to this work (Co-First Authorship).*
@@ -108,6 +105,18 @@ Modeled across standard electrochemical cells (500 mAh 3.7V LiPo @ $\eta = 88\%$
 > 1. **Zero-CPU Tripwire:** PIO-Net slashes quiescent listening power by **70.7%** ($3.41\times$) vs continuous polling, and **37.5%** vs 24 MHz software polling (Config B-Low), purely by offloading the bitstream energy check to silicon.
 > 2. **Deferred DVFS Burst:** Deferring the 125 MHz clock upscale to the 111.4 ms neural inference phase drops capture energy from 71.96 mJ to 26.00 mJ, shrinking total event energy from 83.16 mJ to **36.43 mJ** (>56% reduction).
 > 3. **Mathematical Bounding:** Even in worst-case saturated noise ($f_{\text{max}} = 1.040\text{ s}^{-1}$), system power saturates at **37.89 mW**—maintaining a **61.1% power advantage** over continuous polling. The break-even rate is $f_{\text{break}} = 7.685\text{ s}^{-1}$ (27,668 wakes/h), which is physically impossible to exceed.
+
+---
+
+### Evaluation Figures
+
+<p align="center">
+  <img src="docs/figures/pionet_energy_waterfall.png" width="85%" alt="PIO-Net Energy Waterfall" />
+</p>
+<p align="center">
+  <img src="docs/figures/pionet_det_curves.png" width="48%" alt="PIO-Net DET Curves" />
+  <img src="docs/figures/pionet_confusion_matrix.png" width="48%" alt="PIO-Net Confusion Matrix" />
+</p>
 
 ---
 
